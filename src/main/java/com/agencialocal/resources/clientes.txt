@@ -1,0 +1,7 @@
+12345678-9;Juan Perez;987654321;juan@gmail.com;Los Alerces;100;Puerto Montt;Los Lagos;30;1;PA123456
+98765432-1;Ana Torres;912345678;ana@gmail.com;San Martin;250;Frutillar;Los Lagos;26;2;PA987654
+14523698-7;Carlos Muñoz;923456789;carlos@gmail.com;Prat;75;Puerto Varas;Los Lagos;40;3;PA456789
+16789452-3;Fernanda Rojas;934567891;fernanda@gmail.com;Chorrillos;180;Osorno;Los Lagos;34;4;PA654321
+17896543-2;Luis Herrera;945678912;luis@gmail.com;Lynch;220;Puerto Montt;Los Lagos;29;5;PA741852
+18963254-1;Valentina Castro;956789123;valentina@gmail.com;Balmaceda;330;Puerto Varas;Los Lagos;25;6;PA963258
+15478962-8;Jorge Navarro;967891234;jorge@gmail.com;Egaña;410;Frutillar;Los Lagos;48;7;PA852741

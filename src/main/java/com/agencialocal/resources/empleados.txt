@@ -1,0 +1,7 @@
+27365817-3;Jose Rosales;956789843;jose@llanquihuetour.cl;Maipu;350;Santiago;Metropolitana;28;Guia Turistico;500000;25122025
+18765432-1;Maria Soto;912345678;maria@llanquihuetour.cl;Los Carrera;120;Puerto Montt;Los Lagos;35;Administradora;850000;15032022
+15478963-5;Pedro Gonzalez;998877665;pedro@llanquihuetour.cl;O'Higgins;450;Puerto Varas;Los Lagos;42;Coordinador;950000;10012020
+16543278-9;Carolina Perez;976543210;carolina@llanquihuetour.cl;Antonio Varas;220;Puerto Montt;Los Lagos;31;Guia Turistico;550000;02052023
+14258796-4;Miguel Torres;987123456;miguel@llanquihuetour.cl;Alerce;88;Puerto Montt;Los Lagos;45;Chofer Turistico;650000;18082021
+19874563-2;Daniela Fuentes;965478123;daniela@llanquihuetour.cl;San Martin;510;Frutillar;Los Lagos;29;Ejecutiva Ventas;700000;10112024
+17654329-8;Ricardo Muñoz;954321789;ricardo@llanquihuetour.cl;Del Salvador;145;Puerto Varas;Los Lagos;38;Guia Turistico;580000;15012022
